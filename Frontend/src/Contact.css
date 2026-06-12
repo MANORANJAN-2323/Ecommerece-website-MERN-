@@ -1,0 +1,118 @@
+/* Container */
+.contact-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Title */
+.contact-title {
+  text-align: center;
+  font-size: 40px;
+  color: #1e293b;
+}
+
+.contact-subtitle {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #64748b;
+}
+
+/* Layout */
+.contact-content {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Form */
+.contact-form {
+  flex: 1;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.contact-form h2 {
+  margin-bottom: 15px;
+  color: #2563eb;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #2563eb;
+}
+
+.contact-form textarea {
+  height: 120px;
+  resize: none;
+}
+
+/* Button */
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  transform: scale(1.03);
+}
+
+/* Info */
+.contact-info {
+  flex: 1;
+  background: #0f172a;
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.contact-info h2 {
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  margin: 10px 0;
+}
+
+/* Social Icons */
+.socials {
+  margin-top: 20px;
+}
+
+.socials span {
+  font-size: 24px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-title {
+    font-size: 28px;
+  }
+
+  .contact-content {
+    flex-direction: column;
+  }
+}

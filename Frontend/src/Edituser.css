@@ -1,0 +1,13 @@
+.edit-outer {
+  display: flex;
+  justify-content: center;
+}
+.edit-form {
+  width: 300px;
+}
+.editinput {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+}

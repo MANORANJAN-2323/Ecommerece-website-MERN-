@@ -1,0 +1,43 @@
+.viewtable-outer {
+  width: 85%;
+  margin: 40px auto;
+  border-collapse: collapse;
+}
+
+.viewtable-head {
+  border-bottom: 2px solid #eee;
+}
+
+.viewheading {
+  padding: 15px;
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #777;
+}
+
+.viewrow2 {
+  border-bottom: 1px solid #eee;
+}
+
+.viewrow2:hover {
+  background: #fafafa;
+}
+
+.viewdata {
+  padding: 15px;
+}
+
+/* ===== BUTTONS ===== */
+.viewbutton1 {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+}
+
+.viewbutton2 {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+}

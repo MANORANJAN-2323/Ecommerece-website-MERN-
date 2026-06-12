@@ -1,0 +1,22 @@
+.create-outer{
+  display: flex;
+  justify-content: center;
+
+}
+ .createform{
+   width: 300px;
+}
+.createinput{
+    width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ddd;
+
+}
+.create-button {
+  margin-top: 15px;
+  padding: 10px;
+  background: #333;
+  color: white;
+  border: none;
+}
